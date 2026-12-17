@@ -230,10 +230,10 @@ class ComposerScripts {
     // Drupal 9 requires PHP 7.3 at a minimum.
     // Integrated Composer requires PHP 7.1 at a minimum.
     $patchVersions = [
-      '8.5' => '8.5.9',
-      '8.4' => '8.4.24',
-      '8.3' => '8.3.14',
-      '8.2' => '8.2.26',
+      '8.5' => '8.5.14',
+      '8.4' => '8.4.29',
+      '8.3' => '8.3.38',
+      '8.2' => '8.2.37',
       '8.1' => '8.1.31',
     // EOL final patch version below this line.
       '8.0' => '8.0.30',
