@@ -15,7 +15,7 @@
     ],
     "require": {
         "pantheon-upstreams/upstream-configuration": "dev-main",
-        "composer/installers": "^1.9",
+        "composer/installers": "^2.4",
         "drupal/core-composer-scaffold": "^9.2",
         "drupal/core-recommended": "^9.2",
         "pantheon-systems/drupal-integrations": "^9",
